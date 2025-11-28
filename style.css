@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.place {
+  padding: 20px;
+  width: 240px;
+}
+
+.display {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+}
+
+.body_style {
+  border-radius: 15px;
+}
+
+.contruct {
+  padding: 20px;
+  border: 2px solid rgb(149, 148, 148);
+  border-radius: 10px;
+}
+
+.genral_style {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+::placeholder {
+  font-size: 20px;
+}
+
+.Acent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 10px;
+}
+
+.Acent1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+  padding: 10px;
+}
+
+.btn {
+  padding: 10px;
+  border: none;
+  background-color: rgba(208, 207, 207, 0.481);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  border-radius: 20px;
+}
+
+.btn_num {
+  padding: 10px;
+  border: none;
+  background-color: rgba(131, 129, 129, 0.475);
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  border-radius: 20px;
+
+}
+
+
+.body_style {
+  width: 250px;
+  padding-top: 40px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
